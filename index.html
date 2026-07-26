@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday, Previ 💖</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap');
+*{box-sizing:border-box}
+body{margin:0;font-family:Poppins,sans-serif;color:#fff;background:linear-gradient(135deg,#19002d,#4d145f,#180027);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:45px 45px;opacity:.18}
+section{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px 20px;position:relative}
+.card{max-width:900px;width:100%;text-align:center;background:rgba(255,255,255,.10);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.2);border-radius:30px;padding:45px 25px;box-shadow:0 20px 80px #0007}
+.small{font-size:clamp(12px,2vw,17px);letter-spacing:3px;text-transform:uppercase;opacity:.85}
+h1{font-family:"Great Vibes",cursive;font-size:clamp(55px,11vw,120px);margin:10px 0;color:#ffd6f5;text-shadow:0 0 25px #ff6bd6}
+h2{font-size:clamp(28px,5vw,55px);margin:10px;color:#ffd7f4}
+p{line-height:1.8;font-size:17px}
+button{border:0;border-radius:30px;padding:14px 28px;background:linear-gradient(90deg,#ff77d9,#a974ff);color:white;font-size:16px;font-weight:600;cursor:pointer;box-shadow:0 8px 25px #0005}
+button:hover{transform:scale(1.05)}
+.hidden{display:none}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:25px}
+.gallery img{width:100%;height:280px;object-fit:cover;border-radius:20px;border:3px solid #ffffff55;transition:.4s}
+.gallery img:hover{transform:rotate(2deg) scale(1.03)}
+.letter{max-width:720px;width:100%;margin:25px auto;border-radius:18px;box-shadow:0 15px 45px #0008}
+.timeline{margin:25px auto;max-width:700px;text-align:left}
+.timeline div{padding:18px 20px;margin:12px 0;border-left:4px solid #ff8de1;background:#ffffff12;border-radius:0 15px 15px 0}
+footer{text-align:center;padding:25px;color:#ffd6f5}
+.float{position:absolute;font-size:25px;animation:float 5s ease-in-out infinite}
+.f1{top:10%;left:8%}.f2{top:25%;right:8%;animation-delay:1s}.f3{bottom:15%;left:12%;animation-delay:2s}.f4{bottom:10%;right:12%;animation-delay:3s}
+@keyframes float{50%{transform:translateY(-25px) rotate(10deg)}}
+</style>
+</head>
+<body>
+
+<section>
+<div class="float f1">💖</div><div class="float f2">✨</div><div class="float f3">🦋</div><div class="float f4">🌙</div>
+<div class="card">
+<div class="small">A little birthday surprise for you ✨</div>
+<h1>Happy Birthday, Previ 💕</h1>
+<h2>My Gorgeous Bestie 🥹💖</h2>
+<p>From being the person I barely talked to… to becoming someone who means everything to me.</p>
+<button onclick="document.getElementById('story').scrollIntoView({behavior:'smooth'})">Open Your Surprise ✨</button>
+</div>
+</section>
+
+<section id="story">
+<div class="card">
+<h2>Our little story 💫</h2>
+<div class="timeline">
+<div>📚 <b>9th Standard:</b> We first met, and honestly… we didn't really care about each other 😭</div>
+<div>😂 <b>The funny part:</b> I was probably the person in our squad you liked the least. From “last choice” to “everything” — look at us now! 🥹💖</div>
+<div>💞 <b>11th & 12th:</b> Slowly, we became closer and closer. Especially in 12th, our bond became something truly special.</div>
+<div>🍱 <b>Our memories:</b> Lunch breaks, sharing food, talking about everything, laughing at random things, and making ordinary moments feel special.</div>
+<div>🌙 <b>Today:</b> You are my comfort zone. Whenever I talk to you, even when I am stressed, I feel lighter. You care for me so seriously, and I will always care for and love you too.</div>
+</div>
+<button onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'})">See Our Memories 📸</button>
+</div>
+</section>
+
+<section id="memories">
+<div class="card">
+<h2>Our Beautiful Memories 📸💗</h2>
+<div class="gallery">
+<img src="photo1.jpg"><img src="photo2.jpg"><img src="photo3.jpg"><img src="photo4.jpg"><img src="photo5.jpg">
+</div>
+<p>Every picture holds a little piece of our story ✨</p>
+<button onclick="document.getElementById('letterSection').scrollIntoView({behavior:'smooth'})">One Last Surprise 💌</button>
+</div>
+</section>
+
+<section id="letterSection">
+<div class="card">
+<h2>A Letter For You 💌</h2>
+<p>Some feelings are too special to type… so I wrote them for you.</p>
+<button onclick="document.getElementById('letter').classList.toggle('hidden')">Open My Letter 💖</button>
+<img id="letter" class="letter hidden" src="letter.png">
+<p>Even if life changes, and even if one day you somehow hate me 😭, I will never stop caring about you. You will always be my forever bestest friend — a beautiful gift from God. 💕</p>
+<h2>Forever, Previ & Ammu 🥹💖</h2>
+<p>With lots of love, laughter, care and endless friendship ✨</p>
+</div>
+</section>
+
+<footer>Made with 💖 by Ammu for her gorgeous Previ ✨</footer>
+</body>
+</html>
